@@ -19,7 +19,7 @@ Blockchain security analyst with 12 years of experience optimizing systems, iden
 - Supported post audit remediation and integrated on-chain monitoring for proactive issue detection
 
 ### Previous Experience
-** Developer, later Blockchain Developer and Auditor** (2012–2021)
+**Developer, later Blockchain Developer and Auditor** (2012–2021)
 - Deep code analysis of blockchain components written in Solidity, Vyper, Rust, Move, Go, Lua, Python
 - Developed performance-critical systems including search prediction microservices
 - Built smart contracts and blockchain-integrated solutions
@@ -78,6 +78,119 @@ Ethereum, Solana, Polkadot, Cosmos, Terra, Aleo, Ripple, Arweave, Concordium, Su
 - **Aleo**
 - **Arweave**
 - **Concordium**
+
+### Projects By Ecosystem
+
+#### Solana (32 projects)
+- Spree v2
+- Spree Points
+- Spree Branded Points
+- Holaplex Hub NFTs
+- Holaplex Hub Permissions
+- Holaplex Hub Treasuries
+- Streamflow Finance Distributor
+- Streamflow Finance
+- Realtime Dashboard Gov Contract
+- Solana Foundation Governance
+- Saage Ted Staking
+- Banger
+- Melee Solana Programs
+- Melee Traditional Markets
+- Amulet
+- pStake
+- 1intro Program
+- 4cast Programs
+- Ding Ding xPlace Contracts
+- Friktion Labs Volt
+- MarginFi
+- Pegax Program
+- PsyOptions Tokenized Euros
+- Solairdrop
+- Super Exchange
+- Voltr Vault Program
+
+#### Ethereum/EVM (13 projects)
+- xDFI
+- Gusher
+- NatGold
+- Spree Points EVM
+- Bio Launchpad Agent EVM
+- Streamflow EVM Module
+- 5ire Substrate
+- Applied Blockchain Keo Rails
+- Applied Blockchain Silent Data DeFi Core
+- Applied Blockchain Silent Data DeFi App
+- InsurAce CCMS Smart Contracts
+- InsurAce Tokenomics
+- Theoriq Smart Contracts
+- Theoriq Oracle
+
+#### Terra/CosmWasm (5 projects)
+- Angel Protocol
+- Anchor Protocol
+- TFL Alliance Contracts
+- TFL Enterprise Contracts
+- TFL Warp Contracts
+
+#### Multichain/Bridges (11 projects)
+- Ondo Finance
+- Endless Bridge Contract
+- Axelar Amplifier
+- Axelar Solana Contracts
+- Axelar Stacks Amplifier
+- Flare Data Availability
+- Flare to8 Coreth
+- Flare Songbird Go-Flare
+- Levana
+- Levana Governance
+
+#### Ripple/XRPL (3 projects)
+- Ripple
+- Xahau
+- Evernode Hook
+
+#### Polkadot/Substrate (3 projects)
+- Bitgreen Node
+- Bitgreen Payment Gateway
+
+#### Cosmos (4 projects)
+- BurnDAO CosmoBurn
+- Saage Kolme
+- Saage Six Sigma Kolme
+- Saage Six Sigma v2
+
+#### Aleo (1 project)
+- SnarkVM
+
+#### Arweave (4 projects)
+- AR.IO Network
+- Outcome Protocol
+- AR.IO ANT Process
+- VAOT
+
+#### Avalanche (1 project)
+- AvalancheGo
+
+#### Massa (1 project)
+- Umbrella Network Phoenix
+
+#### Wallets (6 projects)
+- Aureus OX Venmo Foundry
+- Aureus OX iOS
+- XDEFI Chains
+- XDEFI Ctrl Extension
+- XDEFI Ctrl Mobile
+- Censo Wallet Integration 2
+
+#### Identity/DID (2 projects)
+- DID BNB
+- Gateway Protocol EVM
+
+#### Other (4 projects)
+- RAAC Core
+- ICHI Algebra Vaults
+- ICHI Ramses Vaults
+- Cosmic Xahau
 
 ---
 
